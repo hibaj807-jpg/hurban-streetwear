@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HURBAN | Admin</title><link rel="stylesheet" href="admin.css"></head>
+<body><header><a href="index.html">HURBAN<span>®</span></a><span>STORE CONTROL PANEL</span><a href="index.html">VIEW STORE ↗</a></header>
+<main><div class="intro"><p>HURBAN® / MANAGEMENT</p><h1>YOUR STORE.<br><em>YOUR RULES.</em></h1><span>Add products and manage what appears on your storefront.</span></div>
+<section class="stats"><div><small>PRODUCTS IN STORE</small><strong id="total">0</strong></div><div><small>STORAGE</small><strong>THIS BROWSER</strong></div></section>
+<section class="panel"><div class="panel-title"><h2>PRODUCTS</h2><button id="show-form">+ ADD PRODUCT</button></div>
+<form id="product-form" class="product-form hidden"><input id="p-name" placeholder="Product name" required><input id="p-price" type="number" min="0" placeholder="Price in MAD" required><input id="p-sizes" placeholder="Sizes (e.g. S / M / L / XL)" value="S / M / L / XL"><label class="upload">PRODUCT PHOTO <input id="p-image" type="file" accept="image/*"></label><img id="preview" alt="Preview" class="preview hidden"><div class="form-actions"><button type="submit">SAVE PRODUCT</button><button type="button" id="cancel" class="secondary">CANCEL</button></div></form>
+<div id="list" class="list"></div></section>
+<div class="notice"><b>IMPORTANT:</b> This starter version saves products in this browser only (localStorage). It is not yet a shared online database. For a real public shop where admin uploads sync to every visitor, hosting + cloud database are needed.</div>
+</main><script src="admin.js"></script></body></html>
